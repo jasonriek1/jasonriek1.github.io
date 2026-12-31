@@ -495,9 +495,11 @@ a.highlight-chip:hover {
     max-width: var(--max-width);
     margin: 0 auto;
     padding: 8rem 2rem 0;
-    display: grid;
-    grid-template-columns: 7fr 5fr;
-    gap: 4rem;
+}
+
+.about-container {
+    max-width: 860px;
+    margin: 0 auto;
 }
 
 .about-container {
@@ -529,19 +531,20 @@ a.highlight-chip:hover {
     line-height: 1.6;
 }
 
-/* Left column: timeline */
-.about-container:first-child .entry {
+/* Timeline */
+.timeline .entry {
     position: relative;
     margin: 0;
     padding: 0 0 2rem 2rem;
     border-left: 2px solid var(--card-border);
 }
 
-.about-container:first-child .entry:last-child {
+.timeline .entry:last-child {
     border-left-color: transparent;
+    padding-bottom: 0.5rem;
 }
 
-.about-container:first-child .entry::before {
+.timeline .entry::before {
     content: "";
     position: absolute;
     left: -8px;
@@ -553,15 +556,12 @@ a.highlight-chip:hover {
     border: 2px solid var(--primary-color);
 }
 
-/* Right column: cards */
-.about-container:last-child .entry {
-    padding: 1.1rem 1.25rem;
-    background-color: var(--card-color);
-    border: 1px solid var(--card-border);
-    border-radius: 12px;
+/* Skills */
+.skills-list .entry {
+    margin-bottom: 1.25rem;
 }
 
-.about-container:last-child .entry-head {
+.skills-list .entry-head {
     font-size: 1.05rem;
 }
 
@@ -1259,8 +1259,6 @@ html:has(.project-dialog[open]) {
     }
 
     .about-section {
-        grid-template-columns: 1fr;
-        gap: 1rem;
         padding: 7rem 1rem 0;
     }
 
