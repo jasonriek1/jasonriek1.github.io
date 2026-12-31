@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+        <link rel="stylesheet" href="styles.css">
+        <title>Jason Riek - Projects</title>
+        <meta name="description" content="Security projects by Jason Riek, including a vulnerable web app for competition and a Burp Suite-fed pentest workspace.">
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+        <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Jason Riek">
+        <meta property="og:title" content="Projects | Jason Riek">
+        <meta property="og:description" content="Security projects by Jason Riek, including a vulnerable web app for competition and a Burp Suite-fed pentest workspace.">
+        <meta property="og:url" content="https://jasonriek1.github.io/projects.html">
+        <meta property="og:image" content="https://jasonriek1.github.io/assets/og-image.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Jason Riek, Offensive Security and Penetration Testing">
+        <meta name="twitter:card" content="summary_large_image">
+    </head>
+    <body>
+        <nav>
+            <div class="nav__content">
+                <a href="index.html" class="brand" aria-label="Jason Riek, home">
+                    <span class="brand-mark">&gt;_</span><span>jason<span class="brand-dot">.</span>riek</span>
+                </a>
+                <label for="check" class="checkbox" aria-label="Open menu">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="competitions.html">Competitions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="portfolio-section">
+            <div class="page-intro">
+                <h1 class="title"><span>Projects</span></h1>
+            </div>
+
+            <!--
+                Featured projects (wide rows) open a detail panel. The panel's content comes from the
+                <template id="detail-..."> with the same name further down this page.
+                To feature another project: copy an <a class="feature"> block, give it a new
+                href="#name" and data-detail="name", and add a matching <template id="detail-name">.
+            -->
+            <div class="project-features">
+
+                <a href="#northstar" class="feature" data-detail="northstar" aria-haspopup="dialog">
+                    <div class="feature-media">
+                        <img src="assets/northstar.png" alt="Northstar Business Solutions home page">
+                        <span class="status">Competition target</span>
+                    </div>
+                    <div class="feature-body">
+                        <p class="feature-index">01</p>
+                        <h2 class="project-title">Northstar: Vulnerable Web App</h2>
+                        <p class="project-context">SU Information Security Club · Fall 2026</p>
+                        <p class="project-description">
+                            A deliberately vulnerable client portal, built as the target for the club's web app
+                            pentesting competition.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Playwright</span>
+                            <span class="tech-tag">OWASP Top 10</span>
+                        </div>
+                        <span class="project-link">View details <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                </a>
+
+                <a href="#pentest-assistant" class="feature" data-detail="pentest-assistant" aria-haspopup="dialog">
+                    <div class="feature-media feature-media--fit">
+                        <img src="assets/pentest-assistant.png" alt="Pentest Assistant application map with role coverage and manual evidence">
+                        <span class="status">In progress</span>
+                    </div>
+                    <div class="feature-body">
+                        <p class="feature-index">02</p>
+                        <h2 class="project-title">Pentest Assistant</h2>
+                        <p class="project-context">Jacobian Engineering · 2026 – Present</p>
+                        <p class="project-description">
+                            Maps a web app from your Burp Suite traffic as you test and flags access-control gaps
+                            worth checking.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Burp Suite Extension</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <span class="project-link">View details <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                </a>
+
+                <a href="#fluence" class="feature" data-detail="fluence" aria-haspopup="dialog">
+                    <div class="feature-media">
+                        <img src="assets/fluence.jpg" alt="Fluence disease map showing case reports across the United States"
+                             style="object-position: center;">
+                        <span class="status">Capstone</span>
+                    </div>
+                    <div class="feature-body">
+                        <p class="feature-index">03</p>
+                        <h2 class="project-title">Fluence: Disease Surveillance Dashboard</h2>
+                        <p class="project-context">Capstone (CIS 454) · Fall 2025 – Spring 2026</p>
+                        <p class="project-description">
+                            A team web app that maps disease data and lets verified health officials report cases.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                        <span class="project-link">View details <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                </a>
+
+            </div>
+
+            <div class="more-projects">
+                <h2 class="more-heading">More projects</h2>
+                <div class="mini-grid">
+
+                    <div class="mini-card">
+                        <div class="mini-head">
+                            <i class="ri-file-shield-2-line"></i>
+                            <div>
+                                <h3 class="project-title">Document Auto-Redactor</h3>
+                                <p class="project-context">Jacobian Engineering</p>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Scans documents for sensitive pentest information and suggests redactions before they're
+                            shared.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Automation</span>
+                            <span class="tech-tag">Data Protection</span>
+                        </div>
+                    </div>
+
+                    <div class="mini-card">
+                        <div class="mini-head">
+                            <i class="ri-heart-pulse-line"></i>
+                            <div>
+                                <h3 class="project-title">ECG R-Peak Detection</h3>
+                                <p class="project-context">Univ. of Pittsburgh · Summer 2025</p>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A U-Net model in PyTorch that detects ECG R-peaks with 94% accuracy.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">U-Net</span>
+                        </div>
+                    </div>
+
+                    <div class="mini-card">
+                        <div class="mini-head">
+                            <i class="ri-first-aid-kit-line"></i>
+                            <div>
+                                <h3 class="project-title">Goal-Tracking Web App</h3>
+                                <p class="project-context">Syracuse Hackathon · Fall 2024</p>
+                            </div>
+                        </div>
+                        <p class="mini-badge"><i class="ri-award-line"></i> Category winner</p>
+                        <p class="project-description">
+                            Built the frontend for a 4-person team that won the Public Health and Safety category.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Frontend</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Project detail panel (filled from the templates below) -->
+        <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+            <button type="button" class="dialog-close" aria-label="Close project details">
+                <i class="ri-close-line"></i>
+            </button>
+            <div class="dialog-content"></div>
+        </dialog>
+
+        <template id="detail-northstar">
+            <div class="detail-media">
+                <img src="assets/northstar.png" alt="Northstar Business Solutions home page">
+            </div>
+            <div class="detail-body">
+                <h2 class="detail-title">Northstar: Vulnerable Web App</h2>
+                <p class="project-context">Syracuse University Information Security Club · Fall 2026</p>
+                <p class="detail-lead">
+                    A realistic SaaS client portal in the spirit of OWASP Juice Shop, built as the target for the
+                    club's web application penetration testing competition.
+                </p>
+                <h3 class="detail-label">Highlights</h3>
+                <ul class="detail-list">
+                    <li>Seven hidden vulnerabilities across injection, broken access control, and business-logic flaws, with nothing labeled in the UI</li>
+                    <li>Organizer solutions guide with CWE mappings and remediation</li>
+                    <li>77 automated pytest and Playwright tests that confirm each flaw is exploitable while participants' data stays isolated</li>
+                </ul>
+                <h3 class="detail-label">Built with</h3>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">SQLite</span>
+                    <span class="tech-tag">Playwright</span>
+                    <span class="tech-tag">OWASP Top 10</span>
+                </div>
+                <div class="detail-actions">
+                    <a href="https://northstar.isclub.syr.edu" class="cv" target="_blank" rel="noopener">
+                        Visit live site <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                </div>
+            </div>
+        </template>
+
+        <template id="detail-pentest-assistant">
+            <div class="detail-media">
+                <img src="assets/pentest-assistant.png" alt="Pentest Assistant application map with role coverage and manual evidence">
+            </div>
+            <div class="detail-body">
+                <h2 class="detail-title">Pentest Assistant</h2>
+                <p class="project-context">Jacobian Engineering · 2026 – Present · In progress</p>
+                <p class="detail-lead">
+                    A self-hosted workspace for web application pentesters. You test by hand, and the app keeps track
+                    of what you've covered.
+                </p>
+                <h3 class="detail-label">How it works</h3>
+                <ul class="detail-list">
+                    <li>A custom Burp Suite extension streams your traffic into the app as you test</li>
+                    <li>The app builds a live map of pages and API endpoints and tracks which user roles have hit each one</li>
+                    <li>It flags access-control gaps worth testing, like an admin endpoint never tried as a lower-privilege user</li>
+                    <li>At the end, you export the map and evidence, with auth headers redacted, to an AI model for suggested final checks</li>
+                </ul>
+                <h3 class="detail-label">What's next</h3>
+                <p class="detail-text">Connecting directly to AI models, so exports don't have to be uploaded by hand.</p>
+                <h3 class="detail-label">Built with</h3>
+                <div class="tech-stack">
+                    <span class="tech-tag">Burp Suite Extension</span>
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">FastAPI</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                    <span class="tech-tag">Docker</span>
+                </div>
+            </div>
+        </template>
+
+        <template id="detail-fluence">
+            <div class="detail-media">
+                <img src="assets/fluence.jpg" alt="Fluence disease map showing case reports across the United States">
+            </div>
+            <div class="detail-body">
+                <h2 class="detail-title">Fluence: Disease Surveillance Dashboard</h2>
+                <p class="project-context">Capstone (CIS 454) · 4-person team · Fall 2025 – Spring 2026</p>
+                <p class="detail-lead">
+                    A full-stack web app for tracking disease activity across many types of diseases and illnesses.
+                </p>
+                <h3 class="detail-label">Features</h3>
+                <ul class="detail-list">
+                    <li>Maps live disease data from the CDC and disease.sh APIs on an interactive map</li>
+                    <li>Verified health officials can submit case counts</li>
+                    <li>An early-stage model predicts cases from current statistics and past trends</li>
+                </ul>
+                <h3 class="detail-label">My role</h3>
+                <p class="detail-text">
+                    I worked on the backend integration: the Supabase API endpoints and the pipeline that verifies
+                    health officials before they can report cases.
+                </p>
+                <h3 class="detail-label">Built with</h3>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">Supabase</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Leaflet</span>
+                    <span class="tech-tag">REST APIs</span>
+                </div>
+            </div>
+        </template>
+
+        <footer class="site-footer">
+            <div class="footer__content">
+                <p>&copy; 2027 Jason Riek &middot; Syracuse, NY</p>
+                <div class="footer-links">
+                    <a href="mailto:jasonriek342@yahoo.com" target="_blank" aria-label="Email">
+                        <i class="ri-mail-line"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jason-riek-89812832a" target="_blank" aria-label="LinkedIn">
+                        <i class="ri-linkedin-box-fill"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="projects.js"></script>
+    </body>
+</html>
